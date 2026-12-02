@@ -1,0 +1,29 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "email": "shjdgwj123@gmail.com",
+    "name": "GWJ"
+  },
+  "description": "\u878d\u5408\u6559\u5b66\u578b\u8bba\u6587\u7cbe\u8bfb\u4e0e\u6570\u5b66\u63a8\u5bfc\u5206\u6790\u7684\u72ec\u7acb Skill\uff0c\u4fdd\u7559\u9010\u56fe\u6559\u5b66\u4e0e\u53cd\u9632\u5fa1\u6027\u5199\u4f5c\u89c4\u8303\u3002",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "defaultPrompt": "\u4f7f\u7528 Paper Deep Reader \u6df1\u5ea6\u7cbe\u8bfb\u6211\u63d0\u4f9b\u7684\u8bba\u6587\u3002",
+        "developerName": "GWJ",
+        "displayName": "Paper Deep Reader",
+        "longDescription": "\u4ece\u76f4\u89c9\u5230\u4e25\u8c28\u6570\u5b66\uff0c\u7ed3\u5408\u8d2f\u7a7f\u7b97\u4f8b\u3001\u9010\u5f0f\u63a8\u5bfc\u3001\u8bc1\u660e\u5206\u6790\u3001\u5173\u952e\u56fe\u8868\u89e3\u8bfb\u548c\u79d1\u7814\u542f\u53d1\u3002\u4e0d\u4f9d\u8d56\u811a\u672c\u6216\u5916\u90e8\u670d\u52a1\u3002",
+        "shortDescription": "\u6570\u5b66\u8bba\u6587\u6df1\u5ea6\u7cbe\u8bfb\u4e0e\u6559\u5b66"
+      }
+    }
+  },
+  "keywords": [
+    "paper reading",
+    "mathematics",
+    "signal processing",
+    "research",
+    "\u8bba\u6587\u7cbe\u8bfb",
+    "\u6570\u5b66\u63a8\u5bfc"
+  ],
+  "name": "paper-deep-reader",
+  "version": "2.0.0"
+}
